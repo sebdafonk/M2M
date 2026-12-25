@@ -37,3 +37,6 @@ COMMAND LINE
 M2M.exe --out <output> [--kits <folder>] [--bpm 120] [--no-swing] [--next-to-kit] [--log <file>] <folders...>
 
 Rebuild: build.bat (Core.cs, Program.cs, M2M.ico, logo.png). icone.py redraws the icon. mxgrp.py and verif.py are test tools.
+
+LICENSE
+GNU General Public License v3, see the LICENSE file.
