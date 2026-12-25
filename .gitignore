@@ -3,3 +3,4 @@ M2M.exe
 M2M.ini
 index_backup/
 __pycache__/
+!docs/M2M.exe

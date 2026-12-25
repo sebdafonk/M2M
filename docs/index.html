@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M2M: Maschine patterns to MPC and MIDI</title>
+<meta name="description" content="Free Windows tool that converts Maschine group patterns (.mxgrp) to MPC patterns (.mpcpattern) and MIDI files.">
+<link rel="icon" href="icon.png">
+<style>
+:root { color-scheme: dark; --bg: #1e1f28; --panel: #292b37; --text: #f3f1f7; --soft: #b9b7c6; --hot: #ffb020; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 "Segoe UI", system-ui, sans-serif; }
+main, footer { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+header { display: flex; gap: 24px; align-items: center; padding: 56px 0 28px; }
+header img { width: 104px; height: 104px; flex: none; }
+h1 { font-size: 46px; line-height: 1.1; margin: 0 0 6px; }
+h2 { font-size: 24px; margin: 44px 0 10px; }
+header p { margin: 0; color: var(--soft); font-size: 19px; }
+a { color: var(--hot); }
+.get { display: inline-block; background: var(--hot); color: #1e1f28; font-weight: 600; padding: 12px 24px; border-radius: 8px; text-decoration: none; }
+.get:hover, .get:focus-visible { background: #ffc65c; }
+.note { color: var(--soft); font-size: 15px; }
+.shot { display: block; width: 100%; max-width: 780px; height: auto; margin: 28px 0; border-radius: 6px; }
+li { margin: 6px 0; }
+code { background: var(--panel); padding: 2px 6px; border-radius: 4px; font-size: .9em; overflow-wrap: anywhere; }
+footer { display: flex; gap: 16px; align-items: center; padding-top: 32px; padding-bottom: 48px; color: var(--soft); font-size: 14px; }
+footer img { width: 48px; height: 48px; flex: none; }
+@media (max-width: 520px) { header { flex-direction: column; align-items: flex-start; padding-top: 32px; } h1 { font-size: 38px; } }
+</style>
+</head>
+<body>
+<main>
+<header>
+<img src="icon.png" alt="">
+<div><h1>M2M</h1><p>Turns the patterns of your Maschine kits into MPC patterns and MIDI files.</p></div>
+</header>
+<p><a class="get" href="M2M.exe" download>Download M2M for Windows</a></p>
+<p class="note">One file, nothing to install. The program is not signed, so Windows may show a warning the first time.</p>
+<img class="shot" src="screenshot.png" width="780" height="671" alt="M2M window with two Maschine folders dropped, the output folder and the options">
+<h2>How to use it</h2>
+<ol>
+<li>Drop your Maschine library folders into the window.</li>
+<li>Choose the output folder.</li>
+<li>Optional: point "Match pads" to your existing MPC kits (<code>.xpm</code>), so each note lands on the pad that holds the same sample.</li>
+<li>Click Convert.</li>
+</ol>
+<h2>What you get</h2>
+<ul>
+<li>One <code>.mpcpattern</code> for the kit, and one for each instrument the pattern uses.</li>
+<li>One <code>.mid</code> of the same pattern, for any other software.</li>
+<li>Kit swing included, or left out if you prefer.</li>
+</ul>
+<p>M2M does not convert kits or samples, and never changes your Maschine files.</p>
+<h2>Seeing the patterns in MPC</h2>
+<p>Close MPC before converting into an expansion folder. MPC keeps an index of each expansion; M2M sets the old one aside, and MPC rebuilds it when it starts.</p>
+<h2>Known limits</h2>
+<ul>
+<li>A pad played at several pitches keeps its rhythm in the <code>.mpcpattern</code>, but not its pitch.</li>
+<li>Synth sounds such as Massive or Monark keep their notes; you choose the instrument in MPC.</li>
+<li>Knob automation is not converted.</li>
+</ul>
+<p><a href="https://github.com/sebdafonk/M2M">Source code on GitHub</a></p>
+</main>
+<footer><img src="dafonk.png" alt="DAFONK"><span>Made by DAFONK. Maschine is a trademark of Native Instruments, MPC a trademark of Akai Professional. M2M is not affiliated with either company.</span></footer>
+</body>
+</html>
