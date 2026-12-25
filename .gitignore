@@ -1,0 +1,5 @@
+# Build output, personal settings and MPC index backups
+M2M.exe
+M2M.ini
+index_backup/
+__pycache__/
